@@ -8,10 +8,12 @@ header {
 }
 
 nav {
-    margin: 2em;
+    font-size: 1.2em;
+    font-weight: bold;
+    margin: 1.5em;
     margin-left: 6em;
     margin-right: 6em;
-    padding: 1em;
+    padding: 0.8em;
     grid-area: nav;
 }
 
