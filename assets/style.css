@@ -11,3 +11,10 @@ body>*:not(canvas) {
     position: relative;
     z-index: 1;
 }
+
+body {
+    font-family: "Nunito Sans", sans-serif;
+    min-height: 100vh;
+    background-color: #0f332a;
+    color: #f1f5f9;
+}
