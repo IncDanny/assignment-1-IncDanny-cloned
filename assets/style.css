@@ -18,3 +18,21 @@ body {
     background-color: #0f332a;
     color: #f1f5f9;
 }
+
+nav {
+    margin: 2em;
+    margin-left: 6em;
+    margin-right: 6em;
+    padding: 1em;
+}
+
+nav ul {
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+}
+
+nav ul a {
+    text-decoration: none;
+    color: #f1f5f9;
+}
