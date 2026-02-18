@@ -13,7 +13,7 @@ nav {
     margin: 1.5em;
     margin-left: 6em;
     margin-right: 6em;
-    padding: 0.8em;
+    padding: 0.6em;
     grid-area: nav;
 }
 
@@ -26,6 +26,7 @@ aside {
 }
 
 footer {
+    padding: 1em;
     grid-area: footer;
 }
 
