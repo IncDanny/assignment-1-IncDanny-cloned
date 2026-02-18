@@ -1,0 +1,13 @@
+/* Below is where the canvas is set up for the animation */
+canvas#bg {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* making sure body stays on top of canvas*/
+body>*:not(canvas) {
+    position: relative;
+    z-index: 1;
+}
