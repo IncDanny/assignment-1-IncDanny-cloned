@@ -103,3 +103,29 @@ nav ul a {
     text-shadow: 0 1px 3px #f1f5f923;
     border: 1px solid #00000038;
 }
+
+.homePageMainContainer {
+    height: 100%;
+    background-color: blue;
+    display: grid;
+    align-items: center;
+    grid-template-columns: 50% 50%;
+    grid-template-rows: auto;
+    grid-template-areas: "LeftChild RightChild";
+}
+
+.homePageMainContainerLeftChild {
+    display: grid;
+    justify-content: right;
+    margin: 1em;
+    background-color: red;
+    grid-area: LeftChild;
+}
+
+.homePageMainContainerRightChild {
+    display: grid;
+    justify-content: left;
+    margin: 1em;
+    background-color: yellow;
+    grid-area: RightChild;
+}
