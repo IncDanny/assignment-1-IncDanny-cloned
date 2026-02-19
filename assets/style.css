@@ -106,7 +106,6 @@ nav ul a {
 
 .homePageMainContainer {
     height: 100%;
-/*     background-color: blue; */
     display: grid;
     align-items: center;
     grid-template-columns: 40% 60%;
@@ -149,6 +148,12 @@ nav ul a {
 
 .homePageMainContainerRightChild {
     display: grid;
+    justify-items: start;
+    grid-area: RightChild;
+}
+
+.rightChildCenteringContainer {
+    display: grid;
     grid-template-rows: auto;
     grid-template-columns: auto;
     grid-template-areas: 
@@ -156,9 +161,9 @@ nav ul a {
     "RightMiddleChild"
     "RightBottomChild"
     ;
-    justify-items: start;
-    grid-area: RightChild;
-    padding: 1em;
+    justify-items: center;
+    padding: 2em;
+    box-sizing: border-box;
 }
 
 .rightTopChild {
