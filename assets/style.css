@@ -212,3 +212,13 @@ nav ul a {
     border-radius: 50%;
     box-shadow: 0 8px 32px #0000006c;
 }
+
+.wordDocumentPage {
+    font-size: 1.2em;
+    width: 100%;
+    max-width: 62em;
+    box-sizing: border-box;
+    background-color: white;
+    color: black;
+    padding: clamp(1em, 19vw - 4em, 6em);
+}
