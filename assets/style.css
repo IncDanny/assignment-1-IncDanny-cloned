@@ -202,3 +202,8 @@ nav ul a {
     align-items: center;
     justify-items: center;
 }
+
+.videodemoMainContainer a {
+    text-decoration: none;
+    color:#0f332a;
+}
