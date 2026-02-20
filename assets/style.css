@@ -183,7 +183,6 @@ nav ul a {
     box-sizing: border-box;
     background-color: white;
     color: black;
-    margin: 0.1em;
     padding: 6em clamp(1em, calc(19vw - 4em), 6em);
 }
 
