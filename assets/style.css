@@ -229,11 +229,6 @@ nav ul a {
     box-shadow: 0 8px 32px #0000006c;
 }
 
-.reportPageLayout {
-    display: grid;
-    justify-content: center;
-}
-
 .wordDocumentPage {
     font-size: 1.2em;
     width: 100%;
