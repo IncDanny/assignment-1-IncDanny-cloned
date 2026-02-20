@@ -73,8 +73,6 @@ nav ul a {
     box-shadow: 0 8px 32px #0000006c;
 }
 
-
-
 .tintLightWhite {
     background: #f0f0f540;
     color: #f1f5f9;
@@ -127,6 +125,10 @@ nav ul a {
     padding: 2em;
 }
 
+/* .homePageLeftContainer .centeringContainer {
+    align-items: flex-end;
+} */
+
 .homePageRightContainer {
     display: grid;
     justify-items: start;
@@ -134,8 +136,20 @@ nav ul a {
     padding: 2em;
 }
 
+/* .homePageRightContainer .centeringContainer {
+    align-items: cent;
+} */
+
 .centeringContainer {
-    justify-items: center;
+    display: flex;
+    flex-flow: column;
+    flex-wrap: wrap;
+    gap: 2em;
+    align-items: center;
+}
+
+.glassTextContainer {
+    padding: 1em;
 }
 
 /* .homePageMainContainer {
