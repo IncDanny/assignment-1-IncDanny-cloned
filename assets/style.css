@@ -200,8 +200,14 @@ nav ul a {
 }
 
 .projectsPageMainContainer {
+    padding: 3em;
     display: grid;
-    grid-template: repeat(2);
+    grid-template-columns: repeat(3, 33%);
+    grid-template-rows: repeat(2, 50%);
+}
+
+.projectsPageMainContainer div {
+    margin: 2em;
 }
 
 .wordDocumentPage {
