@@ -77,12 +77,12 @@ body {
 
 .contactPageLayout {
     display: grid;
-    grid-template-columns: 1fr auto 1fr;
+    grid-template-columns: 60% 40%;
     grid-template-rows: auto 1fr auto;
     grid-template-areas:
-        "nav nav nav"
-        "space1 main space2"
-        "footer footer footer"
+        "nav nav"
+        "main aside"
+        "footer footer"
     ;
 }
 
@@ -245,5 +245,9 @@ nav ul a {
 }
 
 .contactFormContainer {
-    width: 50em;
+    background-color: blue;
+}
+
+.betterContactContainer {
+    background-color: red;
 }
