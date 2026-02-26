@@ -245,9 +245,32 @@ nav ul a {
 }
 
 .contactFormContainer {
+    padding: 1em;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end ;
     background-color: blue;
 }
 
 .betterContactContainer {
+    padding: 1em;
     background-color: red;
+}
+
+.formStyling {
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    padding: 1em;
+    gap: 1em;
+}
+
+/* input, label {
+    display: block;
+} */
+
+.textInputStyling {
+    border-radius: 16px;
+    font-size: medium;
+    padding: 0.5em;
 }
