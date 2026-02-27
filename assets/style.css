@@ -271,6 +271,7 @@ nav ul a {
     grid-template-columns: 1fr 1fr;
     padding: 1em;
     gap: 1em;
+    font-weight: bold;
 }
 
 .formStyling input {
@@ -279,7 +280,8 @@ nav ul a {
 }
 
 #messageCategory {
-    font-size: 2em;
+    padding: 1em;
+    font-size: 1em;
 }
 
 #messageBodyCell {
@@ -298,10 +300,17 @@ nav ul a {
 #getMyCVCell {
     grid-row: 5; grid-column: 1 / span 2; 
     flex-direction: row;
+    align-items: center;
 }
 
 #sendCell {
+    font-size: 1.2em;
+    font-weight: bold;
+    place-self: center;
+    padding-left: 2em;
+    padding-right: 2em;
     grid-row: 6;
+    grid-column: 1 / span 2;
 }
 
 .betterContactContainer {

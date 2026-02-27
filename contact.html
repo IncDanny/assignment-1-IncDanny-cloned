@@ -23,41 +23,39 @@
     <main class="contactPageMain">
         <div class="contactFormContainer glassFrosted tintLightWhite">
             <h1>Contact form:</h1>
-            <form action="#" method="post" class="formStyling">
+            <form action="mailto:incdanny@gmail.com" method="post" class="formStyling">
                 <div>
                     <label for="firstname">First Name:</label>
-                    <input type="text" name="firstname" id="firstname" required>
+                    <input class="glassFrosted tintWhite" type="text" name="firstname" id="firstname" required>
                 </div>
                 <div>
                     <label for="lastname">Last Name:</label>
-                    <input type="text" name="lastname" id="lastname" required>
+                    <input class="glassFrosted tintWhite" type="text" name="lastname" id="lastname" required>
                 </div>
                 <div>
                     <label for="phonenumber">Phone Number:</label>
-                    <input type="tel" pattern="^(?:0|\+44)\s?(\d\s?){9,10}$" placeholder="07123 456789"
-                        title="Please enter a valid UK phone number starting with 0 or +44" name="phonenumber"
-                        id="phonenumber">
+                    <input class="glassFrosted tintWhite" type="tel" pattern="^(?:0|\+44)\s?(\d\s?){9,10}$" title="Please enter a valid UK phone number starting with 0 or +44" name="phonenumber" id="phonenumber">
                 </div>
                 <div>
                     <label for="email">Email:</label>
-                    <input type="email" name="email" id="email" required>
+                    <input class="glassFrosted tintWhite" type="email" name="email" id="email" required>
                 </div>
                 <div>
                     <label for="messageCategory">Message Category:</label>
-                    <select name="messageCategory" id="messageCategory">
-                        <option value="genEnquiry" selected>General Enquiry</option>
-                        <option value="jobOffer">Job Offer</option>
+                    <select class="glassFrosted tintWhite" name="messageCategory" id="messageCategory">
+                        <option value="genEnquiry">General Enquiry</option>
+                        <option value="jobOffer" selected>Job Offer</option>
                     </select>
                 </div>
                 <div id="messageBodyCell">
                     <label for="messageBody">Your Message:</label>
-                    <textarea name="messageBody" id="messageBody"></textarea>
+                    <textarea class="glassFrosted tintWhite" name="messageBody" id="messageBody"></textarea>
                 </div>
                 <div id="getMyCVCell">
                     <input type="checkbox" name="getMyCV" id="getMyCV" checked>
                     <label for="getMyCV">Receive a copy of my latest, up-to-date CV</label>
                 </div>
-                <input  id="sendCell" type="submit" value="Send">
+                <input  class="glassFrosted tintWhite" id="sendCell" type="submit" value="Send">
             </form>
         </div>
 
