@@ -28,38 +28,38 @@
         <div class="contactFormContainer glassFrosted tintLightWhite">
             <h1>Contact form:</h1>
             <form action="mailto:incdanny@gmail.com" method="post" class="formStyling">
-                <div>
+                <div id="fname">
                     <label for="firstname">First Name:</label>
                     <input class="glassFrosted tintWhite" type="text" name="firstname" id="firstname" required>
                 </div>
-                <div>
+                <div id="lname">
                     <label for="lastname">Last Name:</label>
                     <input class="glassFrosted tintWhite" type="text" name="lastname" id="lastname" required>
                 </div>
-                <div>
+                <div id="phone">
                     <label for="phonenumber">Phone Number:</label>
                     <input class="glassFrosted tintWhite" type="tel" pattern="^(?:0|\+44)\s?(\d\s?){9,10}$" title="Please enter a valid UK phone number starting with 0 or +44" name="phonenumber" id="phonenumber">
                 </div>
-                <div>
+                <div id="eml">
                     <label for="email">Email:</label>
                     <input class="glassFrosted tintWhite" type="email" name="email" id="email" required>
                 </div>
-                <div>
+                <div id="category">
                     <label for="messageCategory">Message Category:</label>
                     <select class="glassFrosted tintWhite" name="messageCategory" id="messageCategory">
                         <option value="genEnquiry">General Enquiry</option>
                         <option value="jobOffer" selected>Job Offer</option>
                     </select>
                 </div>
-                <div id="messageBodyCell">
+                <div id="message">
                     <label for="messageBody">Your Message:</label>
                     <textarea class="glassFrosted tintWhite" name="messageBody" id="messageBody"></textarea>
                 </div>
-                <div id="getMyCVCell">
+                <div id="getCV">
                     <input type="checkbox" name="getMyCV" id="getMyCV" checked>
                     <label for="getMyCV">Receive a copy of my latest, up-to-date CV</label>
                 </div>
-                <input  class="glassFrosted tintWhite" id="sendCell" type="submit" value="Send">
+                <input  class="glassFrosted tintWhite" id="sendButton" type="submit" value="Send">
             </form>
         </div>
 

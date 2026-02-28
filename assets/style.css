@@ -112,6 +112,33 @@ body {
         ;
     }
 
+    .contactPageMain {
+        display: grid;
+        align-items: center;
+        justify-items: end;
+        margin: 1em;
+    }
+
+    .formStyling {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "fname lname"
+            "phone eml"
+            "category space"
+            "message message"
+            "getCV getCV"
+            "send send"
+        ;
+        padding: 1em;
+        gap: 1em;
+        font-weight: bold;
+    }
+
+    .betterContactLinks {
+        justify-items: start;
+    }
+
     .videodemoPageLayout {
         display: grid;
         grid-template-columns: 100%;
@@ -198,7 +225,7 @@ body {
     .contactPageLayout {
         display: grid;
         grid-template-columns: 100%;
-        grid-template-rows: auto auto 1fr 1fr auto;
+        grid-template-rows: auto auto 1fr auto auto;
         grid-template-areas:
             "header"
             "nav"
@@ -206,6 +233,35 @@ body {
             "aside"
             "footer"
         ;
+    }
+
+    .contactPageMain {
+        display: grid;
+        justify-items: center;
+        padding: 1em;
+    }
+
+    .formStyling {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "fname"
+            "lname"
+            "phone"
+            "eml"
+            "category"
+            "space"
+            "message"
+            "getCV"
+            "send"
+        ;
+        padding: 1em;
+        gap: 1em;
+        font-weight: bold;
+    }
+
+    .betterContactLinks {
+        justify-items: center;
     }
 
     .videodemoPageLayout {
@@ -413,14 +469,12 @@ nav ul {
 }
 
 
-
-
 .projectCard {
     margin: 2em;
     display: grid;
     grid-template-rows: 1fr 1fr;
     height: 20em;
-    border-radius: 20px;
+    border-radius: 16px;
     overflow: hidden;
     box-shadow: 0 8px 32px #0000006c;
 }
@@ -469,16 +523,10 @@ nav ul {
     color: #0f332a;
 }
 
-.contactPageMain {
-    display: grid;
-    align-items: center;
-    justify-items: end;
-    margin: 1em;
-}
-
 .contactFormContainer {
     width: 100%;
     max-width: 40em;
+    margin: 1em;
     padding: 1em;
     display: flex;
     flex-direction: column;
@@ -492,12 +540,35 @@ nav ul {
     gap: 0.5em;
 }
 
-.formStyling {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    padding: 1em;
-    gap: 1em;
-    font-weight: bold;
+
+#fname {
+    grid-area: fname;
+}
+
+#lname {
+    grid-area: lname;
+}
+
+#phone {
+    grid-area: phone;
+}
+
+#eml {
+    grid-area: eml;
+}
+
+#category {
+    grid-area: category;
+}
+
+#message {
+    grid-area: message;
+}
+
+#getCV {
+    grid-area: getCV;
+    flex-direction: row;
+    align-items: center;
 }
 
 .formStyling input {
@@ -526,23 +597,20 @@ nav ul {
 #getMyCVCell {
     grid-row: 5;
     grid-column: 1 / span 2;
-    flex-direction: row;
-    align-items: center;
+
 }
 
-#sendCell {
+#sendButton {
     font-size: 1.2em;
     font-weight: bold;
     place-self: center;
     padding-left: 2em;
     padding-right: 2em;
-    grid-row: 6;
-    grid-column: 1 / span 2;
+    grid-area: send;
 }
 
 .betterContactLinks {
     display: grid;
-    justify-items: start;
     align-items: center;
     margin: 1em;
 }
