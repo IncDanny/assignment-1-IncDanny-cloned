@@ -7,6 +7,29 @@
 
 header {
     grid-area: header;
+    margin: 1.5em;
+    margin-left: 6em;
+    margin-right: 6em;
+    padding: 0.6em;
+}
+
+/* Mobile */
+@media only screen and (max-width: 1200px) {
+    header {
+        display: flex;
+        margin: 2em;
+    }
+
+    #clicked header {
+        align-self: start;
+        justify-self: start;
+    }
+
+    #clicked:target header {
+        align-self: stretch;
+        justify-self: stretch;
+    }
+    
 }
 
 nav {
@@ -15,280 +38,8 @@ nav {
     grid-area: nav;
 }
 
-main {
-    grid-area: main;
-}
-
-aside {
-    grid-area: aside;
-}
-
-footer {
-    padding: 1em;
-    grid-area: footer;
-}
-
-/* Below is where the canvas is set up for the animation */
-canvas#bg {
-    position: fixed;
-    inset: 0;
-    z-index: 0;
-    pointer-events: none;
-}
-
-/* making sure body stays on top of canvas*/
-body>*:not(canvas) {
-    position: relative;
-    z-index: 1;
-}
-
-body {
-    font-family: "Nunito Sans", sans-serif;
-    min-height: 100vh;
-    background-color: #0f332a;
-    color: #f1f5f9;
-}
-
-/* Desktop */
-@media only screen and (min-width: 1200px) {
-    .homePageLayout {
-        display: grid;
-        grid-template-columns: 40% 60%;
-        grid-template-rows: auto auto 1fr auto auto;
-        grid-template-areas:
-            "header header"
-            "nav nav"
-            "aside main"
-            "footer footer"
-        ;
-    }
-
-    .homePageLeftContainer {
-        display: grid;
-        justify-items: end;
-        align-items: center;
-        padding: 2em;
-    }
-
-
-    .homePageRightContainer {
-        display: grid;
-        justify-items: start;
-        align-items: center;
-        padding: 2em;
-    }
-
-    .homePageRightContainer h1 {
-        font-size: 7em;
-    }
-
-    .projectsPageLayout {
-        display: grid;
-        grid-template-columns: 100%;
-        grid-template-rows: auto auto 1fr auto;
-        grid-template-areas:
-            "header"
-            "nav"
-            "main"
-            "footer"
-        ;
-    }
-
-    .projectsPageMainContainer {
-        padding: 3em;
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-    }
-
-    .contactPageLayout {
-        display: grid;
-        grid-template-columns: 65% 35%;
-        grid-template-rows: auto auto 1fr auto;
-        grid-template-areas:
-            "header header"
-            "nav nav"
-            "main aside"
-            "footer footer"
-        ;
-    }
-
-    .contactPageMain {
-        display: grid;
-        align-items: center;
-        justify-items: end;
-        margin: 1em;
-    }
-
-    .formStyling {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        grid-template-areas:
-            "fname lname"
-            "phone eml"
-            "category space"
-            "message message"
-            "getCV getCV"
-            "send send"
-        ;
-        padding: 1em;
-        gap: 1em;
-        font-weight: bold;
-    }
-
-    .betterContactLinks {
-        justify-items: start;
-    }
-
-    .videodemoPageLayout {
-        display: grid;
-        grid-template-columns: 100%;
-        grid-template-rows: auto auto 1fr auto;
-        grid-template-areas:
-            "header"
-            "nav"
-            "main"
-            "footer"
-        ;
-    }
-
-    .reportPageLayout {
-        display: grid;
-        grid-template-columns: 1fr auto 1fr;
-        grid-template-rows: auto auto 1fr auto;
-        grid-template-areas:
-            "header header header"
-            "nav nav nav"
-            "space1 main space2"
-            "footer footer footer"
-        ;
-
-    }
-
-    header {
-        margin: 1.5em;
-        margin-left: 6em;
-        margin-right: 6em;
-        padding: 0.6em;
-    }
-
-
-
-}
-
 /* Mobile */
 @media only screen and (max-width: 1200px) {
-    .homePageLayout {
-        display: grid;
-        grid-template-columns: 100%;
-        grid-template-rows: auto auto auto 1fr auto;
-        grid-template-areas:
-            "header"
-            "nav"
-            "aside"
-            "main"
-            "footer"
-        ;
-    }
-
-    .homePageLeftContainer {
-        padding: 2em;
-    }
-
-    .homePageRightContainer {
-        padding: 2em;
-    }
-
-    .homePageRightContainer h1 {
-        font-size: 5em;
-    }
-
-
-
-    .projectsPageLayout {
-        display: grid;
-        grid-template-columns: 100%;
-        grid-template-rows: auto auto 1fr auto;
-        grid-template-areas:
-            "header"
-            "nav"
-            "main"
-            "footer"
-        ;
-    }
-
-    .projectsPageMainContainer {
-        padding: 2em;
-        display: grid;
-        grid-template-columns: 1fr;
-    }
-
-    .contactPageLayout {
-        display: grid;
-        grid-template-columns: 100%;
-        grid-template-rows: auto auto 1fr auto auto;
-        grid-template-areas:
-            "header"
-            "nav"
-            "main"
-            "aside"
-            "footer"
-        ;
-    }
-
-    .contactPageMain {
-        display: grid;
-        justify-items: center;
-        padding: 1em;
-    }
-
-    .formStyling {
-        display: grid;
-        grid-template-columns: 1fr;
-        grid-template-areas:
-            "fname"
-            "lname"
-            "phone"
-            "eml"
-            "category"
-            "space"
-            "message"
-            "getCV"
-            "send"
-        ;
-        padding: 1em;
-        gap: 1em;
-        font-weight: bold;
-    }
-
-    .betterContactLinks {
-        justify-items: center;
-    }
-
-    .videodemoPageLayout {
-        display: grid;
-        grid-template-columns: 100%;
-        grid-template-rows: auto auto 1fr auto;
-        grid-template-areas:
-            "header"
-            "nav"
-            "main"
-            "footer"
-        ;
-    }
-
-    .reportPageLayout {
-        display: grid;
-        grid-template-columns: 1fr auto 1fr;
-        grid-template-rows: auto auto 1fr auto;
-        grid-template-areas:
-            "header header header"
-            "nav nav nav"
-            "space1 main space2"
-            "footer footer footer"
-        ;
-
-    }
-
     .showNav,
     .hideNav {
         display: block;
@@ -357,29 +108,21 @@ body {
     #clicked:target nav {
         display: flex;
     }
+}
 
-    header {
-        display: flex;
-        margin: 2em;
-        padding: 0.5em;
-    }
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+}
 
-    #clicked header {
-        align-self: start;
-        justify-self: start;
-    }
-
-    #clicked:target header {
-        align-self: stretch;
-        justify-self: stretch;
-    }
-
+/* Mobile */
+@media only screen and (max-width: 1200px) {
     nav ul {
         flex-direction: column;
         gap: 1em;
         font-size: 1.3em;
     }
-
 }
 
 nav ul a {
@@ -387,49 +130,84 @@ nav ul a {
     color: #f1f5f9;
 }
 
-nav ul {
-    list-style: none;
+
+
+main {
+    grid-area: main;
 }
 
-nav ul {
-    display: flex;
-    justify-content: space-around;
+aside {
+    grid-area: aside;
 }
 
-.glassFrosted {
-    backdrop-filter: blur(5px) saturate(200%);
-    -webkit-backdrop-filter: blur(5px) saturate(200%);
-    border-radius: 16px;
-    box-shadow: 0 8px 32px #0000006c;
-}
-
-.tintLightWhite {
-    background: #f0f0f540;
-    color: #f1f5f9;
-    text-shadow: 0 1px 3px #000000a0;
-    border: 1px solid #ffffff38;
-
-}
-
-.tintWhite {
-    background: #f1f5f9b6;
-    color: #0f332a;
-    text-shadow: 0 1px 3px #f1f5f935;
-    border: 1px solid #ffffff38;
-
-}
-
-.tintDark {
-    background: #0000007d;
-    color: #f1f5f9;
-    text-shadow: 0 1px 3px #f1f5f923;
-    border: 1px solid #00000038;
-}
-
-.glassTextContainer {
+footer {
     padding: 1em;
+    grid-area: footer;
 }
 
+/* Below is where the canvas is set up for the animation */
+canvas#bg {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* making sure body stays on top of canvas*/
+body>*:not(canvas) {
+    position: relative;
+    z-index: 1;
+}
+
+body {
+    font-family: "Nunito Sans", sans-serif;
+    min-height: 100vh;
+    background-color: #0f332a;
+    color: #f1f5f9;
+}
+
+
+.homePageLayout {
+    display: grid;
+    grid-template-columns: 40% 60%;
+    grid-template-rows: auto auto 1fr auto auto;
+    grid-template-areas:
+        "header header"
+        "nav nav"
+        "aside main"
+        "footer footer"
+    ;
+}
+
+/* Mobile */
+@media only screen and (max-width: 1200px) {
+    .homePageLayout {
+        grid-template-columns: 100%;
+        grid-template-rows: auto auto auto 1fr auto;
+        grid-template-areas:
+            "header"
+            "nav"
+            "aside"
+            "main"
+            "footer"
+        ;
+    }
+}
+
+.homePageLeftContainer {
+    display: grid;
+    justify-items: end;
+    align-items: center;
+    padding: 2em;
+}
+
+
+.homePageRightContainer {
+    display: grid;
+    justify-items: start;
+    align-items: center;
+    padding: 2em;
+}
 
 .centeringContainer {
     display: flex;
@@ -439,11 +217,18 @@ nav ul {
     align-items: center;
 }
 
-
 .homePageRightContainer h1 {
+    font-size: 7em;
     text-align: center;
     border-top: 1px solid #0f332a;
     border-bottom: 1px solid #0f332a;
+}
+
+/* Mobile */
+@media only screen and (max-width: 1200px) {
+    .homePageRightContainer h1 {
+        font-size: 5em;
+    }
 }
 
 .homePageRightContainer h2 {
@@ -454,6 +239,10 @@ nav ul {
 .homePageRightContainer h3 {
     font-size: 1.5em;
     font-style: italic;
+}
+
+.glassTextContainer {
+    padding: 1em;
 }
 
 .profilePic {
@@ -468,6 +257,31 @@ nav ul {
     box-shadow: 0 8px 32px #0000006c;
 }
 
+.projectsPageLayout {
+    display: grid;
+    grid-template-columns: 100%;
+    grid-template-rows: auto auto 1fr auto;
+    grid-template-areas:
+        "header"
+        "nav"
+        "main"
+        "footer"
+    ;
+}
+
+.projectsPageMainContainer {
+    padding: 3em;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+/* Mobile */
+@media only screen and (max-width: 1200px) {
+    .projectsPageMainContainer {
+        padding: 2em;
+        grid-template-columns: 1fr;
+    }
+}
 
 .projectCard {
     margin: 2em;
@@ -498,29 +312,80 @@ nav ul {
     display: block;
 }
 
-.wordDocumentPage {
-    font-size: 1.2em;
-    width: 100%;
-    max-width: 62em;
-    box-sizing: border-box;
-    background-color: white;
-    color: black;
-    padding: 6em clamp(1em, calc(19vw - 4em), 6em);
-    margin-top: 2em;
-    margin-bottom: 2em;
-    box-shadow: 0 8px 32px #0000006c;
+.contactPageLayout {
+    display: grid;
+    grid-template-columns: 65% 35%;
+    grid-template-rows: auto auto 1fr auto;
+    grid-template-areas:
+        "header header"
+        "nav nav"
+        "main aside"
+        "footer footer"
+    ;
 }
 
-.videodemoMainContainer {
-    display: flex;
-    flex-flow: column;
+/* Mobile */
+@media only screen and (max-width: 1200px) {
+    .contactPageLayout {
+        grid-template-columns: 100%;
+        grid-template-rows: auto auto 1fr auto auto;
+        grid-template-areas:
+            "header"
+            "nav"
+            "main"
+            "aside"
+            "footer"
+        ;
+    }
+}
+
+.contactPageMain {
+    display: grid;
     align-items: center;
-    justify-content: center;
+    justify-items: end;
+    margin: 1em;
 }
 
-.videodemoMainContainer a {
-    text-decoration: none;
-    color: #0f332a;
+/* Mobile */
+@media only screen and (max-width: 1200px) {
+    .contactPageMain {
+        justify-items: center;
+        padding: 1em;
+    }
+}
+
+.formLayout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+        "fname lname"
+        "phone eml"
+        "category space"
+        "message message"
+        "getCV getCV"
+        "send send"
+    ;
+    padding: 1em;
+    gap: 1em;
+    font-weight: bold;
+}
+
+/* Mobile */
+@media only screen and (max-width: 1200px) {
+    .formLayout {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "fname"
+            "lname"
+            "phone"
+            "eml"
+            "category"
+            "space"
+            "message"
+            "getCV"
+            "send"
+        ;
+    }
 }
 
 .contactFormContainer {
@@ -540,6 +405,10 @@ nav ul {
     gap: 0.5em;
 }
 
+.formLayout input {
+    padding: 0.5em;
+    font-size: 0.9em;
+}
 
 #fname {
     grid-area: fname;
@@ -561,29 +430,13 @@ nav ul {
     grid-area: category;
 }
 
-#message {
-    grid-area: message;
-}
-
-#getCV {
-    grid-area: getCV;
-    flex-direction: row;
-    align-items: center;
-}
-
-.formStyling input {
-    padding: 0.5em;
-    font-size: 0.9em;
-}
-
 #messageCategory {
     padding: 0.5em;
     font-size: 0.9em;
 }
 
-#messageBodyCell {
-    grid-row: 4;
-    grid-column: 1 / span 2;
+#message {
+    grid-area: message;
 }
 
 #messageBody {
@@ -594,10 +447,10 @@ nav ul {
     padding: 0.5em;
 }
 
-#getMyCVCell {
-    grid-row: 5;
-    grid-column: 1 / span 2;
-
+#getCV {
+    grid-area: getCV;
+    flex-direction: row;
+    align-items: center;
 }
 
 #sendButton {
@@ -610,9 +463,17 @@ nav ul {
 }
 
 .betterContactLinks {
+    justify-items: start;
     display: grid;
     align-items: center;
     margin: 1em;
+}
+
+/* Mobile */
+@media only screen and (max-width: 1200px) {
+    .betterContactLinks {
+        justify-items: center;
+    }
 }
 
 .contactLinks {
@@ -652,4 +513,84 @@ nav ul {
     max-width: 3em;
     aspect-ratio: 1 / 1;
     object-fit: cover;
+}
+
+.videodemoPageLayout {
+    display: grid;
+    grid-template-columns: 100%;
+    grid-template-rows: auto auto 1fr auto;
+    grid-template-areas:
+        "header"
+        "nav"
+        "main"
+        "footer"
+    ;
+}
+
+.videodemoMainContainer {
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.videodemoMainContainer a {
+    text-decoration: none;
+    color: #0f332a;
+}
+
+.reportPageLayout {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    grid-template-rows: auto auto 1fr auto;
+    grid-template-areas:
+        "header header header"
+        "nav nav nav"
+        "space1 main space2"
+        "footer footer footer"
+    ;
+
+}
+
+.wordDocumentPage {
+    font-size: 1.2em;
+    width: 100%;
+    max-width: 62em;
+    box-sizing: border-box;
+    background-color: white;
+    color: black;
+    padding: 6em clamp(1em, calc(19vw - 4em), 6em);
+    margin-top: 2em;
+    margin-bottom: 2em;
+    box-shadow: 0 8px 32px #0000006c;
+}
+
+.glassFrosted {
+    backdrop-filter: blur(5px) saturate(200%);
+    -webkit-backdrop-filter: blur(5px) saturate(200%);
+    border-radius: 16px;
+    box-shadow: 0 8px 32px #0000006c;
+}
+
+.tintLightWhite {
+    background: #f0f0f540;
+    color: #f1f5f9;
+    text-shadow: 0 1px 3px #000000a0;
+    border: 1px solid #ffffff38;
+
+}
+
+.tintWhite {
+    background: #f1f5f9b6;
+    color: #0f332a;
+    text-shadow: 0 1px 3px #f1f5f935;
+    border: 1px solid #ffffff38;
+
+}
+
+.tintDark {
+    background: #0000007d;
+    color: #f1f5f9;
+    text-shadow: 0 1px 3px #f1f5f923;
+    border: 1px solid #00000038;
 }
