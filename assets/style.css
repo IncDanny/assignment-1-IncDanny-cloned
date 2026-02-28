@@ -340,16 +340,16 @@ nav ul a {
 
 .linkLinkedIN {
     grid-area: link1;
-    border-left: 4px solid #0f332ac6;
-    border-right: 4px solid #0f332ac6;
+    border-left: 4px solid #000000c6;
+    border-right: 4px solid #000000c6;
     padding-left: 1em;
     padding-right: 1em;
 }
 
 .linkGitHub {
     grid-area: link2;
-    border-left: 4px solid #0f332ac6;
-    border-right: 4px solid #0f332ac6;
+    border-left: 4px solid #000000c6;
+    border-right: 4px solid #000000c6;
     padding-left: 1em;
     padding-right: 1em;
 }
