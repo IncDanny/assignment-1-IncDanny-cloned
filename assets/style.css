@@ -201,12 +201,26 @@ body {
     padding: 2em;
 }
 
+/* Mobile */
+@media only screen and (max-width: 1200px) {
+   .homePageLeftContainer {
+    justify-items: center;
+    }
+}
+
 
 .homePageRightContainer {
     display: grid;
     justify-items: start;
     align-items: center;
     padding: 2em;
+}
+
+/* Mobile */
+@media only screen and (max-width: 1200px) {
+   .homePageRightContainer {
+    justify-items: center;
+    }
 }
 
 .centeringContainer {
