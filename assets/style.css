@@ -6,10 +6,6 @@
 }
 
 header {
-    margin: 1.5em;
-    margin-left: 6em;
-    margin-right: 6em;
-    padding: 0.6em;
     grid-area: header;
 }
 
@@ -53,73 +49,233 @@ body {
     color: #f1f5f9;
 }
 
-.homePageLayout {
-    display: grid;
-    grid-template-columns: 40% 60%;
-    grid-template-rows: auto auto 1fr auto;
-    grid-template-areas:
-        "header header"
-        "nav nav"
-        "aside main"
-        "footer footer"
-    ;
+/* Desktop */
+@media only screen and (min-width: 1200px) {
+    .homePageLayout {
+        display: grid;
+        grid-template-columns: 40% 60%;
+        grid-template-rows: auto auto 1fr auto;
+        grid-template-areas:
+            "header header"
+            "nav nav"
+            "aside main"
+            "footer footer"
+        ;
+    }
+
+    .projectsPageLayout {
+        display: grid;
+        grid-template-columns: 100%;
+        grid-template-rows: auto auto 1fr auto;
+        grid-template-areas:
+            "header"
+            "nav"
+            "main"
+            "footer"
+        ;
+    }
+
+    .contactPageLayout {
+        display: grid;
+        grid-template-columns: 65% 35%;
+        grid-template-rows: auto auto 1fr auto;
+        grid-template-areas:
+            "header header"
+            "nav nav"
+            "main aside"
+            "footer footer"
+        ;
+    }
+
+    .videodemoPageLayout {
+        display: grid;
+        grid-template-columns: 100%;
+        grid-template-rows: auto auto 1fr auto;
+        grid-template-areas:
+            "header"
+            "nav"
+            "main"
+            "footer"
+        ;
+    }
+
+    .reportPageLayout {
+        display: grid;
+        grid-template-columns: 1fr auto 1fr;
+        grid-template-rows: auto auto 1fr auto;
+        grid-template-areas:
+            "header header header"
+            "nav nav nav"
+            "space1 main space2"
+            "footer footer footer"
+        ;
+
+    }
+
+    header {
+        margin: 1.5em;
+        margin-left: 6em;
+        margin-right: 6em;
+        padding: 0.6em;
+    }
+
+    nav ul {
+        display: flex;
+        justify-content: space-around;
+        list-style: none;
+    }
+
+    #clicked .showText {
+        display: none;
+    }
 }
 
-.reportPageLayout {
-    display: grid;
-    grid-template-columns: 1fr auto 1fr;
-    grid-template-rows: auto auto 1fr auto;
-    grid-template-areas:
-        "header header header"
-        "nav nav nav"
-        "space1 main space2"
-        "footer footer footer"
-    ;
+/* Mobile */
+@media only screen and (max-width: 1200px) {
+    body {
+        display: grid;
+        grid-template-columns: 100%;
+        grid-template-rows: auto auto 1fr 1fr auto;
+        grid-template-areas:
+            "header"
+            "nav"
+            "aside"
+            "main"
+            "footer"
+        ;
+    }
+
+    .projectsPageLayout {
+        display: grid;
+        grid-template-columns: 100%;
+        grid-template-rows: auto auto 1fr auto;
+        grid-template-areas:
+            "header"
+            "nav"
+            "main"
+            "footer"
+        ;
+    }
+
+    .contactPageLayout {
+        display: grid;
+        grid-template-columns: 100%;
+        grid-template-rows: auto auto 1fr 1fr auto;
+        grid-template-areas:
+            "header"
+            "nav"
+            "main"
+            "aside"
+            "footer"
+        ;
+    }
+
+    .videodemoPageLayout {
+        display: grid;
+        grid-template-columns: 100%;
+        grid-template-rows: auto auto 1fr auto;
+        grid-template-areas:
+            "header"
+            "nav"
+            "main"
+            "footer"
+        ;
+    }
+
+    .reportPageLayout {
+        display: grid;
+        grid-template-columns: 1fr auto 1fr;
+        grid-template-rows: auto auto 1fr auto;
+        grid-template-areas:
+            "header header header"
+            "nav nav nav"
+            "space1 main space2"
+            "footer footer footer"
+        ;
+
+    }
+
+    .showNav,
+    .hideNav {
+        display: block;
+        position: relative;
+        margin: 1em;
+        width: 1.25em;
+        height: 1em;
+        cursor: pointer;
+    }
+
+    .showNav::before,
+    .showNav::after,
+    .hideNav::before,
+    .hideNav::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        width: 100%;
+        border-top: 0.2em solid white;
+    }
+
+    /* ── Hamburger ── */
+    .showNav::before {
+        top: 0;
+        border-radius: 2px 2px 0 0;
+        box-shadow: 0 calc(0.5em - 0.1em) 0 white;
+    }
+
+    .showNav::after {
+        bottom: 0;
+        border-radius: 0 0 2px 2px;
+    }
+
+    /* ── X ── */
+    .hideNav::before,
+    .hideNav::after {
+        top: 50%;
+        transform: translateY(-50%) rotate(45deg);
+    }
+
+    .hideNav::after {
+        transform: translateY(-50%) rotate(-45deg);
+    }
+
+    #clicked .showNav {
+        display: grid;
+    }
+
+    #clicked .showText {
+        display: inline;
+    }
+
+    #clicked .hideNav {
+        display: none;
+    }
+
+    #clicked:target .showNav {
+        display: none;
+    }
+
+    #clicked:target .showText {
+        display: none;
+    }
+
+    #clicked:target .hideNav {
+        display: block;
+    }
+
+    nav {
+        display: none;
+    }
+
+    #clicked:target nav {
+        display: block;
+    }
+
+    header {
+        display: inline;
+    }
 }
 
-.contactPageLayout {
-    display: grid;
-    grid-template-columns: 65% 35%;
-    grid-template-rows: auto auto 1fr auto;
-    grid-template-areas:
-        "header header"
-        "nav nav"
-        "main aside"
-        "footer footer"
-    ;
-}
-
-.videodemoPageLayout {
-    display: grid;
-    grid-template-columns: 100%;
-    grid-template-rows: auto auto 1fr auto;
-    grid-template-areas:
-        "header"
-        "nav"
-        "main"
-        "footer"
-    ;
-}
-
-.projectsPageLayout {
-    display: grid;
-    grid-template-columns: 100%;
-    grid-template-rows: auto auto 1fr auto;
-    grid-template-areas:
-        "header"
-        "nav"
-        "main"
-        "footer"
-    ;
-
-}
-
-
-nav ul {
-    display: flex;
-    justify-content: space-around;
-    list-style: none;
-}
 
 nav ul a {
     text-decoration: none;
@@ -263,7 +419,7 @@ nav ul a {
     padding: 1em;
     display: flex;
     flex-direction: column;
-    justify-items: center ;
+    justify-items: center;
 }
 
 .contactFormContainer div {
@@ -292,20 +448,21 @@ nav ul a {
 }
 
 #messageBodyCell {
-    grid-row: 4; 
+    grid-row: 4;
     grid-column: 1 / span 2;
 }
 
 #messageBody {
     resize: none;
     flex: 1;
-    min-height: 6em; 
+    min-height: 6em;
     font-size: 0.9em;
     padding: 0.5em;
 }
 
 #getMyCVCell {
-    grid-row: 5; grid-column: 1 / span 2; 
+    grid-row: 5;
+    grid-column: 1 / span 2;
     flex-direction: row;
     align-items: center;
 }
@@ -332,9 +489,9 @@ nav ul a {
     display: grid;
     justify-items: center;
     grid-template-columns: 1fr 1fr;
-    grid-template-areas: 
-    "betterContactHeader betterContactHeader"
-    "link1 link2"
+    grid-template-areas:
+        "betterContactHeader betterContactHeader"
+        "link1 link2"
     ;
     gap: 1em;
 }
