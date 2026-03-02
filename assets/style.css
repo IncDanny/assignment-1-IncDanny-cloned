@@ -11,7 +11,9 @@ header {
     margin-left: 6em;
     margin-right: 6em;
     padding: 0.6em;
+    transition: 0.5s;
 }
+
 
 /* Mobile */
 @media only screen and (max-width: 1200px) {
@@ -37,6 +39,21 @@ nav {
     font-weight: bold;
     grid-area: nav;
 }
+
+/* Desktop only */
+@media only screen and (min-width: 1200px) {
+    nav ul li {
+        border-top: 2px solid #f1f5f900;
+        border-bottom: 2px solid #f1f5f900;
+        transition: 0.3s;
+    }
+
+    nav ul li:hover {
+        border-top: 2px solid #f1f5f996;
+        border-bottom: 2px solid #f1f5f996;
+    }
+}
+
 
 /* Mobile */
 @media only screen and (max-width: 1200px) {
@@ -117,6 +134,8 @@ ul {
     justify-content: space-around;
 }
 
+
+
 /* Mobile */
 @media only screen and (max-width: 1200px) {
     nav ul {
@@ -187,9 +206,9 @@ footer ul a {
 @media only screen and (max-width: 1200px) {
     footer {
         grid-template-columns: 1fr 30vw;
-        grid-template-areas: 
-        "copyright sitemaptext"
-        "version sitemap"
+        grid-template-areas:
+            "copyright sitemaptext"
+            "version sitemap"
         ;
         padding: 1em;
     }
@@ -197,7 +216,7 @@ footer ul a {
     footer ul {
         flex-direction: column;
     }
-    
+
 }
 
 
@@ -298,7 +317,7 @@ body {
 /* Mobile */
 @media only screen and (max-width: 1200px) {
     .homePageRightContainer h1 {
-        font-size: 4em;
+        font-size: 3em;
     }
 }
 
