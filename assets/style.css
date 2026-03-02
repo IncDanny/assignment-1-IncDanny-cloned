@@ -29,7 +29,7 @@ header {
         align-self: stretch;
         justify-self: stretch;
     }
-    
+
 }
 
 nav {
@@ -40,6 +40,7 @@ nav {
 
 /* Mobile */
 @media only screen and (max-width: 1200px) {
+
     .showNav,
     .hideNav {
         display: block;
@@ -110,7 +111,7 @@ nav {
     }
 }
 
-nav ul {
+ul {
     list-style: none;
     display: flex;
     justify-content: space-around;
@@ -125,7 +126,8 @@ nav ul {
     }
 }
 
-nav ul a {
+
+ul a {
     text-decoration: none;
     color: #f1f5f9;
 }
@@ -141,9 +143,64 @@ aside {
 }
 
 footer {
-    padding: 1em;
+    backdrop-filter: blur(5px) saturate(200%);
+    -webkit-backdrop-filter: blur(5px) saturate(200%);
+    border-radius: 16px;
+    box-shadow: 0 8px 32px #0000006c;
+    background: #0000007d;
+    color: #c3c3c3;
+    text-shadow: 0 1px 3px #f1f5f923;
+    border: 1px solid #00000038;
     grid-area: footer;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    grid-template-rows: auto;
+    grid-template-areas:
+        "copyright sitemaptext sitemap"
+        "version sitemaptext sitemap"
+    ;
+    padding: 1em 6em 1em 6em;
+    row-gap: 1em;
 }
+
+footer ul a {
+    color: #c3c3c3;
+}
+
+.copyright {
+    grid-area: copyright;
+}
+
+.siteVersion {
+    grid-area: version;
+}
+
+.siteMapText {
+    grid-area: sitemaptext;
+}
+
+.siteMap {
+    grid-area: sitemap;
+}
+
+/* Mobile */
+@media only screen and (max-width: 1200px) {
+    footer {
+        grid-template-columns: 1fr 30vw;
+        grid-template-areas: 
+        "copyright sitemaptext"
+        "version sitemap"
+        ;
+        padding: 1em;
+    }
+
+    footer ul {
+        flex-direction: column;
+    }
+    
+}
+
+
 
 /* Below is where the canvas is set up for the animation */
 canvas#bg {
@@ -203,8 +260,8 @@ body {
 
 /* Mobile */
 @media only screen and (max-width: 1200px) {
-   .homePageLeftContainer {
-    justify-items: center;
+    .homePageLeftContainer {
+        justify-items: center;
     }
 }
 
@@ -218,8 +275,8 @@ body {
 
 /* Mobile */
 @media only screen and (max-width: 1200px) {
-   .homePageRightContainer {
-    justify-items: center;
+    .homePageRightContainer {
+        justify-items: center;
     }
 }
 
@@ -241,7 +298,7 @@ body {
 /* Mobile */
 @media only screen and (max-width: 1200px) {
     .homePageRightContainer h1 {
-        font-size: 5em;
+        font-size: 4em;
     }
 }
 
