@@ -6,11 +6,12 @@
 }
 
 header {
+    display: flex;
+    overflow: hidden;
     grid-area: header;
     margin: 1.5em;
     margin-left: 6em;
     margin-right: 6em;
-    padding: 0.6em;
     transition: 0.5s;
 }
 
@@ -18,7 +19,8 @@ header {
 /* Mobile */
 @media only screen and (max-width: 1200px) {
     header {
-        display: flex;
+        flex-direction: column;
+        padding: 0.6em;
         margin: 2em;
     }
 
@@ -35,23 +37,37 @@ header {
 }
 
 nav {
+    display: flex;
+    width: 100%;
     font-size: 1.2em;
     font-weight: bold;
     grid-area: nav;
 }
 
-/* Desktop only */
+nav ul {
+    width: 100%;
+    display: grid;
+    justify-items: center;
+    align-items: center;
+    grid-template-columns: repeat(5, 1fr);
+}
+
+/* Desktop animations */
 @media only screen and (min-width: 1200px) {
     nav ul li {
-        border-top: 2px solid #f1f5f900;
-        border-bottom: 2px solid #f1f5f900;
+        padding: 0.6em;
+        position: relative;
+        width: 93%;
+        text-align: center;
         transition: 0.3s;
     }
 
     nav ul li:hover {
-        border-top: 2px solid #f1f5f996;
-        border-bottom: 2px solid #f1f5f996;
+        background-color: #f1f5f93f;
     }
+
+    
+
 }
 
 
@@ -119,8 +135,16 @@ nav {
     }
 
     nav {
+        width: auto;
         display: none;
         margin: 1em;
+    }
+
+    nav ul {
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(5, 1fr);
+        gap: 1em;
+        font-size: 1.3em;
     }
 
     #clicked:target nav {
@@ -135,22 +159,10 @@ ul {
 }
 
 
-
-/* Mobile */
-@media only screen and (max-width: 1200px) {
-    nav ul {
-        flex-direction: column;
-        gap: 1em;
-        font-size: 1.3em;
-    }
-}
-
-
 ul a {
     text-decoration: none;
     color: #f1f5f9;
 }
-
 
 
 main {
