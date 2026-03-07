@@ -488,6 +488,7 @@ body {
         "fname lname"
         "phone eml"
         "category space"
+        "subject subject"
         "message message"
         "getCV getCV"
         "send send"
@@ -507,6 +508,7 @@ body {
             "phone"
             "eml"
             "category"
+            "subject"
             "space"
             "message"
             "getCV"
@@ -541,6 +543,10 @@ textarea {
     padding: 0.5em;
 }
 
+::placeholder {
+    color: #0f332a89;
+}
+
 #fname {
     grid-area: fname;
 }
@@ -559,6 +565,10 @@ textarea {
 
 #category {
     grid-area: category;
+}
+
+#subj {
+    grid-area: subject;
 }
 
 #messageCategory {

@@ -30,19 +30,19 @@
             <form action="mailto:incdanny@gmail.com" method="post" class="formLayout">
                 <div id="fname">
                     <label for="firstname">First Name:</label>
-                    <input class="glassFrosted tintWhite" type="text" name="firstname" id="firstname" required>
+                    <input class="glassFrosted tintWhite" type="text" name="firstname" id="firstname" placeholder="John" required>
                 </div>
                 <div id="lname">
                     <label for="lastname">Last Name:</label>
-                    <input class="glassFrosted tintWhite" type="text" name="lastname" id="lastname" required>
+                    <input class="glassFrosted tintWhite" type="text" name="lastname" id="lastname" placeholder="Appleseed" required>
                 </div>
                 <div id="phone">
                     <label for="phonenumber">Phone Number:</label>
-                    <input class="glassFrosted tintWhite" type="tel" pattern="^(?:0|\+44)\s?(\d\s?){9,10}$" title="Please enter a valid UK phone number starting with 0 or +44" name="phonenumber" id="phonenumber">
+                    <input class="glassFrosted tintWhite" type="tel" pattern="^(?:0|\+44)\s?(\d\s?){9,10}$" title="Please enter a valid UK phone number starting with 0 or +44" name="phonenumber" id="phonenumber" placeholder="07123 456789">
                 </div>
                 <div id="eml">
                     <label for="email">Email:</label>
-                    <input class="glassFrosted tintWhite" type="email" name="email" id="email" required>
+                    <input class="glassFrosted tintWhite" type="email" name="email" id="email" placeholder="email@example.com" required>
                 </div>
                 <div id="category">
                     <label for="messageCategory">Message Category:</label>
@@ -51,9 +51,13 @@
                         <option value="jobOffer" selected>Job Offer</option>
                     </select>
                 </div>
+                <div id="subj">
+                    <label for="subject">Subject Line:</label>
+                    <input class="glassFrosted tintWhite" type="text" name="subject" id="subject" placeholder="Subject" required>
+                </div>
                 <div id="message">
-                    <label for="messageBody">Your Message:</label>
-                    <textarea class="glassFrosted tintWhite" name="messageBody" id="messageBody"></textarea>
+                    <label for="messageBody">Message:</label>
+                    <textarea class="glassFrosted tintWhite" name="messageBody" id="messageBody" placeholder="Your Message..." required></textarea>
                 </div>
                 <div id="getCV">
                     <input type="checkbox" name="getMyCV" id="getMyCV" checked>
