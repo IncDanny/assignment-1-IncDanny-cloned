@@ -25,32 +25,73 @@
     </header>
 
     <main class="wordDocumentPage">
-        <h1>Report title</h1>
-                <p>Report page</p>
-                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Adipisci, nisi. Magni ratione quam ullam, aliquam quod maxime distinctio neque, nemo vel provident molestiae maiores velit quidem possimus rerum, blanditiis rem iure sequi doloribus. Enim dolorum suscipit deserunt. Deserunt praesentium, aut quibusdam, ea sapiente esse dolor dolorem adipisci illo debitis provident eveniet eum aliquam voluptatum accusamus perferendis totam reiciendis aliquid, laboriosam enim quae doloremque voluptas neque dignissimos. Ipsa fuga eius distinctio non quaerat aliquam praesentium excepturi? Officia, aliquid voluptates molestiae magnam, quidem qui incidunt nisi nulla ex ipsum deleniti cumque perferendis, laudantium ea! Totam qui neque provident cupiditate odit, praesentium sit!</p>
-                <p>Report page</p>
-                <p>Report page</p>
-                <p>Report page</p>
-                <h2>section 1</h2>
-                <p>Report page</p>
-                <p>Report page</p>
-                <p>Report page</p>
-                <h3>Section 1.1</h3>
-                <p>Report page</p>
-                <p>Report page</p>
-                <h3>Section 1.2</h3>
-                <p>Report page</p>
-                <h2>section 2</h2>
-                <p>Report page</p>
-                <p>Report page</p>
-                <p>Report page</p>
-                <p>Report page</p>
-                <h3>Section 2.1</h3>
-                <p>Report page</p>
-                <p>Report page</p>
-                <h4>Section 2.1.1</h4>
-                <p>Report page</p>
-                <p>Report page</p>
+         <h1>CSY1063 – Portfolio Website: Development Report</h1>
+        <p><span class="boldText">Student:</span> Dan Prisacaru | <span class="boldText">Module:</span> CSY1063 Web Development | <span class="boldText">Year:</span> 2025–26</p>
+
+        <h2>1. Introduction</h2>
+        <p>This report documents the design and development of my personal portfolio website, built as part of the CSY1063 Web Development module.</p> 
+        <p>The site spans five pages — a home page, projects page, contact page, video demonstration page, and this report page — developed entirely using HTML5 and CSS3. Going into the module I had very limited experience with HTML and CSS, so the gap between where I started and where the site ended up is what I'm most proud of when I look back at the term.</p>
+
+        <h2>2. Development Log</h2>
+
+        <h3>2.1 Early Stages – Structure and Layout</h3>
+        <p>The first few weeks were spent getting comfortable with the fundamentals: the basics of HTML and CSS, linking stylesheets, box model and using grid for page layouts. I quickly learned that getting the grid template areas right before worrying about aesthetics made the whole process much easier to manage.</p>
+        <p>I settled on giving each page its own body class (e.g. <span class="keywords">homePageLayout</span>, <span class="keywords">contactPageLayout</span>) mapping to distinct grid configurations in the CSS. This kept the stylesheet organised and meant each page could have its own column structure while still sharing the same header, footer, nav, and glass-effect components.</p>
+
+        <h3>2.2 – Version Control with Git and GitHub</h3>
+        <p>In week 3 we learned how to connect Git and GitHub to VS Code and work with branches. This was a turning point — it gave me the confidence to start fresh and rebuild the pages from scratch with a better approach, creating a branch to develop and test new features before merging into main. Knowing that main was always in a working state made the rest of the development process much less stressful.</p>
+
+        <h3>2.3 Mid-Term – Responsive Design and the Hamburger Menu</h3>
+        <p>Making the site responsive was a significant step up in complexity. I used a <span class="keywords">max-width: 1200px</span> media query as the breakpoint between desktop and mobile and the method I used to find that out was by simply resizing the browser windows and observing when the webpage UI started to break. On desktop, the home page uses a two-column grid; on mobile this collapses to a single centred column.</p>
+        <p>The hamburger navigation was also quite a significant milestone. The module covered HTML5 and CSS3 as the two core languages, so the implementation follows exactly what we were taught in class — using <span class="keywords">id="clicked"</span> on the body and the <span class="keywords">:target</span> pseudo-class to toggle the menu open and closed without any JavaScript. Getting the show/hide behaviour working correctly took a fair bit of trial and error, but it was very rewarding to solve entirely within the two languages we had studied.</p>
+
+        <h3>2.4 Later Stages – Hover Animations and the Background</h3>
+        <p>Once the structure was solid I turned my attention to animations and visual polish. We studied CSS transitions and <span class="keywords">:hover</span> in class, and I applied these in two key places: 
+            <ul>
+                <li><span class="boldText">The navigation items on desktop</span> highlight with a subtle background colour on hover, giving clear interactive feedback.</li>
+                <li><span class="boldText">The navigation menu on mobile</span> smoothly expands and contracts as it is being toggled on or off.</li>
+                <li><span class="boldText">The project cards</span> were the more ambitious one — on hover each card becomes slightly larger and becomes highlighted with a brighter box-shadow, achieved by reducing the card's margin so it expands into the surrounding space. A <span class="keywords">transition: 0.3s</span> on both properties makes the effect smooth.</li>
+            </ul>
+        </p>
+        <p>The idea for an animated background was one of the first things in my head when I started the project. I wanted something that felt mathematically driven and that would visually resemble neural nodes and networks forming — fitting for an AI and Data Science portfolio. This was developed with the assistance of Anthropic AI (Claude), as documented in the source code comments, and runs on an HTML5 <span class="keywords">&lt;canvas&gt;</span> element fixed behind all content at <span class="keywords">z-index: 0</span>. All integration into the existing layout was handled independently.</p>
+        <p>The report page was styled to resemble a word-processor document — white background, dark text and typical paddings around the edges.</p>
+
+        <h2>3. Design Decisions</h2>
+
+        <h3>3.1 Colour Palette</h3>
+        <p>The primary background colour is a deep forest green (<span class="keywords">#0f332a</span>). I wanted a dark base that felt sophisticated and different from the typical dark-grey or navy seen on most developer portfolios — green also fits well with an AI and data science context, with associations to terminal interfaces and data visualisation.</p>
+
+        <h3>3.2 Glassmorphism</h3>
+        <p>The frosted-glass effect was a deliberate aesthetic choice. Almost every modern operating system uses it now — macOS, iOS, and the latest versions of Windows all feature translucent, blurred panels as a core part of their UI — so it felt like the right direction for a portfolio that is meant to feel current and polished.</p>
+
+        <h3>3.3 Typography</h3>
+        <p>The font is Nunito Sans, imported via Google Fonts as taught in the module. Clean and geometric — well-suited to a technical portfolio.</p>
+
+        <h3>3.4 Layout Approach</h3>
+        <p>Every layout uses <span class="keywords">display: grid</span> with named template areas, making it easy to restructure for mobile by simply redefining <span class="keywords">grid-template-areas</span> inside a media query. The projects page uses a two-column card grid — a deliberately different structure from other pages as required by the brief.</p>
+
+
+        <h2>4. Reflection</h2>
+        <p>The hardest part of the project was the CSS-only hamburger menu and in particular the mobile navigation animation. Beyond just toggling the menu visible, I wanted the header itself to smoothly expand and contract as the navigation appeared and disappeared — so the whole header grows in height to reveal the nav links, then collapses back down cleanly. Getting the <span class="keywords">:target</span> state, the header width transition, and the nav <span class="keywords">max-height</span> and <span class="keywords">opacity</span> transitions all working together in the right sequence took considerable trial and error, and doing it all without a single line of JavaScript made it especially satisfying to finally get right.</p>
+        <p>If I were to improve the site further I'd add smooth scroll behaviour, a dark/light mode toggle, and eventually a proper back-end for the contact form once I've covered server-side languages.</p>
+        <p>Overall the module gave me a solid foundation in front-end development. Going from no understanding of CSS Grid to a fully responsive, multi-page site with custom animations in a single term was genuinely satisfying — and the debugging process taught me more about how CSS actually works than any reading alone would have.</p>
+
+        <h2>5. HTML &amp; CSS Validation</h2>
+        <p>All HTML and CSS files were validated using the W3C Markup Validation Service (<a href="https://validator.w3.org" target="_blank">validator.w3.org</a>) and the W3C CSS Validation Service (<a href="https://jigsaw.w3.org/css-validator/" target="_blank">jigsaw.w3.org/css-validator/</a>).</p>
+
+        <div class="validationScreenshotsContainer">
+            <div class="validationScreenshotBox">
+                <h3>index.html</h3>
+                <a href="assets/images/index_validation.png" target="_blank"><img src="assets/images/index_validation.png" alt=""></a>
+            </div>
+           
+        </div>
+
+        <h2>6. Video Demonstration</h2>
+        <p>The video demonstration is embedded on the <a href="videodemo.html">Video Demo page</a>. Direct link: <a href="videodemo.html">[INSERT YouTube/MediaSpace URL]</a></p>
+
+        <h2>7. AI Usage Acknowledgement</h2>
+        <p>In accordance with the module's Category 2 GenAI guidance, Anthropic AI (Claude) was used in an assistive capacity to help develop the mathematical logic behind the network background animation on the HTML5 canvas. This is documented in the source code comments within <span class="keywords">network-animation.js</span>. All HTML structure, CSS layout, design decisions, and integration of the animation were written independently.</p>
 
     </main>
 

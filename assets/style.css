@@ -390,11 +390,23 @@ body {
     grid-template-columns: repeat(2, 1fr);
 }
 
+/* Desktop only column gravity towards centre */
+@media only screen and (min-width: 1200px) {
+    .projectsPageMainContainer > *:nth-child(odd) {
+    justify-self: end;
+}
+
+.projectsPageMainContainer > *:nth-child(even) {
+    justify-self: start;
+}
+}
+
 /* Mobile */
 @media only screen and (max-width: 1200px) {
     .projectsPageMainContainer {
         padding: 2em;
         grid-template-columns: 1fr;
+        justify-items: center;
     }
 }
 
@@ -404,6 +416,8 @@ body {
     grid-template-rows: 50% 50%;
     row-gap: 0.5em;
     height: 35em;
+    width: calc(100% - 4em);
+    max-width: 45em;
     border-radius: 16px;
     overflow: hidden;
     box-shadow: 0 8px 32px #0000006c;
@@ -726,22 +740,18 @@ textarea {
 
 .wordDocumentPage h1 {
     font-size: 2em;
-    /* Clearly dominant */
     margin-top: 1.2em;
-    /* Significant separation from previous sections */
     margin-bottom: 0.2em;
 }
 
 .wordDocumentPage h2 {
     font-size: 1.6em;
-    /* Strong sub-section header */
     margin-top: 1.1em;
     margin-bottom: 0.1em;
 }
 
 .wordDocumentPage h3 {
     font-size: 1.3em;
-    /* Distinctly larger than p tags */
     margin-top: 1em;
     margin-bottom: 0;
 }
@@ -749,7 +759,49 @@ textarea {
 .wordDocumentPage p {
     margin-top: 0;
     margin-bottom: 0.73em;
-    /* Word "8pt" space after */
+}
+
+.keywords {
+    color: #0f332a;
+    font-style: italic;
+    text-decoration: underline;
+}
+
+.boldText {
+    font-weight: bold;
+}
+
+.wordDocumentPage li {
+    margin-left: 2em;
+}
+
+.wordDocumentPage ul {
+    display: block;
+    list-style: circle;
+}
+
+.validationScreenshotsContainer {
+    display: grid;
+    grid-template-columns: repeat(3, 33%);
+    text-align: center;
+}
+
+.validationScreenshotBox {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+.validationScreenshotBox a {
+    width: 70%;    
+}
+
+.validationScreenshotBox img {
+    width: 100%;
+    object-position: top;
+    object-fit: cover;
+    display: block;
 }
 
 .glassFrosted {
