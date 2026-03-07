@@ -761,6 +761,15 @@ textarea {
     margin-bottom: 0.5em;
 }
 
+.wordDocumentPage ul {
+    margin-top: 1em;
+    margin-bottom: 1.5em;
+}
+
+.wordDocumentPage li {
+    margin-left: 3em;
+}
+
 .keywords {
     color: #0f332a;
     font-style: italic;
@@ -769,10 +778,6 @@ textarea {
 
 .boldText {
     font-weight: bold;
-}
-
-.wordDocumentPage li {
-    margin-left: 2em;
 }
 
 .wordDocumentPage ul {
