@@ -387,7 +387,7 @@ body {
 .projectsPageMainContainer {
     padding: 3em;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
 }
 
 /* Mobile */
@@ -401,11 +401,29 @@ body {
 .projectCard {
     margin: 2em;
     display: grid;
-    grid-template-rows: 1fr 1fr;
-    height: 30em;
+    grid-template-rows: 50% 50%;
+    row-gap: 0.5em;
+    height: 35em;
     border-radius: 16px;
     overflow: hidden;
     box-shadow: 0 8px 32px #0000006c;
+}
+
+/* Mobile */
+@media only screen and (max-width: 1200px) {
+    .projectCard {
+        grid-template-rows: 1fr 1fr;
+        height: 50em;
+    }
+}
+
+.projectCard h2 {
+    text-align: center;
+    padding: 0.4em;
+}
+
+.projectCard p {
+    padding: 0.1em;
 }
 
 /* Desktop only animations
@@ -424,7 +442,7 @@ body {
     padding: 1.5em;
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-items: center;
 }
 
 .projectImage {
@@ -435,6 +453,7 @@ body {
 .projectImage img {
     width: 100%;
     height: 100%;
+    object-position: top;
     object-fit: cover;
     display: block;
 }
