@@ -448,7 +448,7 @@ body {
 
     .projectCard:hover {
         box-shadow: 0 8px 32px #ffffff3a;
-        margin: 1.6em;
+        transform: scale(1.03);
     }
 }
 
