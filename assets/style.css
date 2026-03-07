@@ -782,9 +782,10 @@ textarea {
 
 .validationScreenshotsContainer {
     display: grid;
-    grid-template-columns: repeat(3, 33%);
+    grid-template-columns: repeat(3, 1fr);
     text-align: center;
 }
+
 
 .validationScreenshotBox {
     display: flex;
@@ -795,6 +796,17 @@ textarea {
 
 .validationScreenshotBox a {
     width: 70%;    
+}
+
+/* Mobile */
+@media only screen and (max-width: 1200px) {
+    .validationScreenshotsContainer {
+        grid-template-columns: 1fr;
+    }
+
+    .validationScreenshotBox a {
+    width: 50%;    
+}
 }
 
 .validationScreenshotBox img {
