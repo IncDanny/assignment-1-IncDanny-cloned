@@ -532,9 +532,13 @@ body {
     gap: 0.5em;
 }
 
-.formLayout input {
-    padding: 0.5em;
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+textarea {
+    width: calc(100% - 1em);
     font-size: 0.9em;
+    padding: 0.5em;
 }
 
 #fname {
@@ -584,8 +588,7 @@ body {
     font-size: 1.2em;
     font-weight: bold;
     place-self: center;
-    padding-left: 2em;
-    padding-right: 2em;
+    padding: 0.5em 2em 0.5em 2em;
     grid-area: send;
 }
 
