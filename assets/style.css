@@ -402,13 +402,13 @@ body {
 
 /* Desktop only column gravity towards centre */
 @media only screen and (min-width: 1200px) {
-    .projectsPageMainContainer > *:nth-child(odd) {
-    justify-self: end;
-}
+    .projectsPageMainContainer>*:nth-child(odd) {
+        justify-self: end;
+    }
 
-.projectsPageMainContainer > *:nth-child(even) {
-    justify-self: start;
-}
+    .projectsPageMainContainer>*:nth-child(even) {
+        justify-self: start;
+    }
 }
 
 /* Mobile */
@@ -417,6 +417,20 @@ body {
         padding: 2em;
         grid-template-columns: 1fr;
         justify-items: center;
+    }
+
+    .projectsPageMainContainer>*:nth-child(odd) {
+        background: #0000007d;
+        color: #f1f5f9;
+        text-shadow: 0 1px 3px #f1f5f923;
+        border: 1px solid #00000038;
+    }
+
+    .projectsPageMainContainer>*:nth-child(even) {
+        background: #f1f5f9b6;
+        color: #0f332a;
+        text-shadow: 0 1px 3px #f1f5f935;
+        border: 1px solid #ffffff38;
     }
 }
 
@@ -451,7 +465,8 @@ body {
 }
 
 /* Desktop only animations
- */@media only screen and (min-width: 1200px) {
+ */
+@media only screen and (min-width: 1200px) {
     .projectCard {
         transition: 0.3s;
     }
@@ -697,7 +712,9 @@ textarea {
     font-size: 2em;
     transition: 0.3s;
 
-}.contactLinks a:hover {
+}
+
+.contactLinks a:hover {
     color: #f1f5f9;
     background-color: #0f332a;
 }
@@ -810,11 +827,11 @@ textarea {
     display: flex;
     flex-direction: column;
     align-items: center;
-    
+
 }
 
 .validationScreenshotBox a {
-    width: 70%;    
+    width: 70%;
 }
 
 /* Mobile */
@@ -824,8 +841,8 @@ textarea {
     }
 
     .validationScreenshotBox a {
-    width: 50%;    
-}
+        width: 50%;
+    }
 }
 
 .validationScreenshotBox img {
