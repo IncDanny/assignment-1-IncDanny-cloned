@@ -159,8 +159,18 @@ nav ul {
     nav ul {
         grid-template-columns: 1fr;
         grid-template-rows: repeat(5, 1fr);
-        row-gap: 1em;
         font-size: 1.2em;
+        text-align: center;
+    }
+
+    nav ul li {
+        padding: 0.5em;
+        width: calc(100% - 1.2em);
+        border-radius: 16px;
+    }
+
+    nav ul li:nth-child(odd) {
+        background-color: #f1f5f93f;
     }
 
 }
