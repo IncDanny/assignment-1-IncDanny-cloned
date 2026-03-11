@@ -65,8 +65,6 @@ nav ul {
         background-color: #f1f5f93f;
     }
 
-
-
 }
 
 
@@ -382,6 +380,19 @@ body {
     box-shadow: 0 8px 32px #0000006c;
 }
 
+/* Desktop only animations
+ */
+@media only screen and (min-width: 1200px) {
+    .profilePic, .glassTextContainer, .contactLinks, .projectCard, .contactFormContainer, input[type="submit"], iframe  {
+        transition: 0.3s;
+    }
+
+    .profilePic:hover, .glassTextContainer:hover, .contactLinks:hover, .projectCard:hover, .contactFormContainer:hover, input[type="submit"]:hover, iframe:hover {
+        box-shadow: 0 8px 32px #ffffff3a;
+        transform: scale(1.03);
+    }
+}
+
 .projectsPageLayout {
     display: grid;
     grid-template-columns: 100%;
@@ -462,19 +473,6 @@ body {
 
 .projectCard p {
     padding: 0.1em;
-}
-
-/* Desktop only animations
- */
-@media only screen and (min-width: 1200px) {
-    .projectCard {
-        transition: 0.3s;
-    }
-
-    .projectCard:hover {
-        box-shadow: 0 8px 32px #ffffff3a;
-        transform: scale(1.03);
-    }
 }
 
 .projectText {
