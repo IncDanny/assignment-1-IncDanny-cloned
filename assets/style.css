@@ -741,6 +741,17 @@ textarea {
     color: #0f332a;
 }
 
+iframe {
+    margin: 2em; 
+    border-radius: 16px; 
+    overflow: hidden; 
+    max-width: 100%; 
+    width: 1000px; 
+    height: auto; 
+    aspect-ratio: 16/9; 
+    box-shadow: 0 8px 32px #0000006c;
+}
+
 .reportPageLayout {
     display: grid;
     grid-template-columns: 1fr auto 1fr;
