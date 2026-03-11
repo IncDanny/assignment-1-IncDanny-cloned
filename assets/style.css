@@ -383,11 +383,11 @@ body {
 /* Desktop only animations
  */
 @media only screen and (min-width: 1200px) {
-    .profilePic, .glassTextContainer, .contactLinks, .projectCard, .contactFormContainer, input[type="submit"], iframe  {
+    .profilePic, .glassTextContainer, .contactLinks, .projectCard, .contactFormContainer, input[type="submit"], iframe, nav  {
         transition: 0.3s;
     }
 
-    .profilePic:hover, .glassTextContainer:hover, .contactLinks:hover, .projectCard:hover, .contactFormContainer:hover, input[type="submit"]:hover, iframe:hover {
+    .profilePic:hover, .glassTextContainer:hover, .contactLinks:hover, .projectCard:hover, .contactFormContainer:hover, input[type="submit"]:hover, iframe:hover, nav:hover {
         box-shadow: 0 8px 32px #ffffff3a;
         transform: scale(1.03);
     }
