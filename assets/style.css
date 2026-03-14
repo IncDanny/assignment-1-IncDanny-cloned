@@ -6,13 +6,22 @@
 }
 
 header {
+    grid-area: header;
+    width: 90vw;
+    
     display: flex;
     overflow: hidden;
-    grid-area: header;
-    margin: 1.5em;
-    margin-left: 6em;
-    margin-right: 6em;
+    margin: 2em;
+/*     margin-left: 6em;
+    margin-right: 6em; */
     transition: 0.5s;
+}
+
+/* Desktop only */
+@media only screen and (min-width: 1200px) {
+    header {
+    place-self: center;
+    }
 }
 
 
@@ -383,11 +392,11 @@ body {
 /* Desktop only animations
  */
 @media only screen and (min-width: 1200px) {
-    .profilePic, .glassTextContainer, .contactLinks, .projectCard, .contactFormContainer, input[type="submit"], iframe, nav  {
+    .profilePic, .glassTextContainer, .contactLinks, .projectCard, .contactFormContainer, input[type="submit"], iframe, header  {
         transition: 0.3s;
     }
 
-    .profilePic:hover, .glassTextContainer:hover, .contactLinks:hover, .projectCard:hover, .contactFormContainer:hover, input[type="submit"]:hover, iframe:hover, nav:hover {
+    .profilePic:hover, .glassTextContainer:hover, .contactLinks:hover, .projectCard:hover, .contactFormContainer:hover, input[type="submit"]:hover, iframe:hover, header:hover {
         box-shadow: 0 8px 32px #ffffff3a;
         transform: scale(1.03);
     }
