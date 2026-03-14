@@ -5,15 +5,18 @@
     padding: 0;
 }
 
+/* Most used colours */
+:root {
+    --forestgreen: #0f332a;
+    --mistgrey: #f1f5f9;
+}
+
 header {
     grid-area: header;
     width: 90vw;
-    
     display: flex;
     overflow: hidden;
     margin: 2em;
-/*     margin-left: 6em;
-    margin-right: 6em; */
     transition: 0.5s;
 }
 
@@ -191,7 +194,7 @@ ul {
 
 ul a {
     text-decoration: none;
-    color: #f1f5f9;
+    color: var(--mistgrey);
 }
 
 
@@ -280,8 +283,8 @@ body>*:not(canvas) {
 body {
     font-family: "Nunito Sans", sans-serif;
     min-height: 100vh;
-    background-color: #0f332a;
-    color: #f1f5f9;
+    background-color: var(--forestgreen);
+    color: var(--mistgrey);
 }
 
 
@@ -352,8 +355,8 @@ body {
 .homePageRightContainer h1 {
     font-size: 7em;
     text-align: center;
-    border-top: 1px solid #0f332a;
-    border-bottom: 1px solid #0f332a;
+    border-top: 1px solid var(--forestgreen);
+    border-bottom: 1px solid var(--forestgreen);
 }
 
 /* Mobile */
@@ -441,14 +444,14 @@ body {
 
     .projectsPageMainContainer>*:nth-child(odd) {
         background: #0000007d;
-        color: #f1f5f9;
+        color: var(--mistgrey);
         text-shadow: 0 1px 3px #f1f5f923;
         border: 1px solid #00000038;
     }
 
     .projectsPageMainContainer>*:nth-child(even) {
         background: #f1f5f9b6;
-        color: #0f332a;
+        color: var(--forestgreen);
         text-shadow: 0 1px 3px #f1f5f935;
         border: 1px solid #ffffff38;
     }
@@ -699,31 +702,31 @@ textarea {
 
 .linkLinkedIN {
     grid-area: link1;
-    border-left: 3px solid #0f332a;
-    border-right: 3px solid #0f332a;
+    border-left: 3px solid var(--forestgreen);
+    border-right: 3px solid var(--forestgreen);
     padding-left: 0.5em;
     padding-right: 0.5em;
 }
 
 .linkGitHub {
     grid-area: link2;
-    border-left: 3px solid #0f332a;
-    border-right: 3px solid #0f332a;
+    border-left: 3px solid var(--forestgreen);
+    border-right: 3px solid var(--forestgreen);
     padding-left: 0.5em;
     padding-right: 0.5em;
 }
 
 .contactLinks a {
     text-decoration: none;
-    color: #0f332a;
+    color: var(--forestgreen);
     font-size: 2.2em;
     transition: 0.3s;
 
 }
 
 .contactLinks a:hover {
-    color: #f1f5f9;
-    background-color: #0f332a;
+    color: var(--mistgrey);
+    background-color: var(--forestgreen);
 }
 
 .videodemoPageLayout {
@@ -747,7 +750,7 @@ textarea {
 
 .videodemoMainContainer a {
     text-decoration: none;
-    color: #0f332a;
+    color: var(--forestgreen);
 }
 
 iframe {
@@ -821,7 +824,7 @@ iframe {
 }
 
 .keywords {
-    color: #0f332a;
+    color: var(--forestgreen);
     font-style: italic;
     text-decoration: underline;
 }
@@ -880,7 +883,7 @@ iframe {
 
 .tintLightWhite {
     background: #f0f0f540;
-    color: #f1f5f9;
+    color: var(--mistgrey);
     text-shadow: 0 1px 3px #000000a0;
     border: 1px solid #ffffff38;
 
@@ -888,7 +891,7 @@ iframe {
 
 .tintWhite {
     background: #f1f5f9b6;
-    color: #0f332a;
+    color: var(--forestgreen);
     text-shadow: 0 1px 3px #f1f5f935;
     border: 1px solid #ffffff38;
 
@@ -896,7 +899,7 @@ iframe {
 
 .tintDark {
     background: #0000007d;
-    color: #f1f5f9;
+    color: var(--mistgrey);
     text-shadow: 0 1px 3px #f1f5f923;
     border: 1px solid #00000038;
 }
