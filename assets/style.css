@@ -23,7 +23,7 @@ header {
 /* Desktop only */
 @media only screen and (min-width: 1200px) {
     header {
-    place-self: center;
+        place-self: center;
     }
 }
 
@@ -395,11 +395,26 @@ body {
 /* Desktop only animations
  */
 @media only screen and (min-width: 1200px) {
-    .profilePic, .glassTextContainer, .contactLinks, .projectCard, .contactFormContainer, input[type="submit"], iframe, header  {
+
+    .profilePic,
+    .glassTextContainer,
+    .contactLinks,
+    .projectCard,
+    .contactFormContainer,
+    input[type="submit"],
+    iframe,
+    header {
         transition: 0.3s;
     }
 
-    .profilePic:hover, .glassTextContainer:hover, .contactLinks:hover, .projectCard:hover, .contactFormContainer:hover, input[type="submit"]:hover, iframe:hover, header:hover {
+    .profilePic:hover,
+    .glassTextContainer:hover,
+    .contactLinks:hover,
+    .projectCard:hover,
+    .contactFormContainer:hover,
+    input[type="submit"]:hover,
+    iframe:hover,
+    header:hover {
         box-shadow: 0 8px 32px #ffffff3a;
         transform: scale(1.03);
     }
@@ -754,13 +769,13 @@ textarea {
 }
 
 iframe {
-    margin: 2em; 
-    border-radius: 16px; 
-    overflow: hidden; 
-    max-width: 100%; 
-    width: 1000px; 
-    height: auto; 
-    aspect-ratio: 16/9; 
+    margin: 2em;
+    border-radius: 16px;
+    overflow: hidden;
+    max-width: 100%;
+    width: 1000px;
+    height: auto;
+    aspect-ratio: 16/9;
     box-shadow: 0 8px 32px #0000006c;
 }
 
